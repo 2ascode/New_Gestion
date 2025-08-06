@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="Style/style.css" />
+  </head>
+  <body>
+    <section class="index_body">
+      <header class="index_header">
+        <h1>Bienvenue sur POMME-CITY</h1>
+        <nav>
+            <ul>
+               <li class="index_nav_item"><a href="register.html" >S'inscrire</a></li> 
+               <li class="index_nav_item"><a href="index.html" class="active">Se connecter</a></li> 
+            </ul>
+        </nav>
+      </header>
+      <main class="index_main">
+        
+        <form class="form_auth">
+          <h1 class="form_auth_title">Connexion</h1>
+          <div class="form_item">
+            <label for="user_type">Je suis<span class="required">*</span></label>
+            <select name="user_type">
+              <option value="">---Choisissez votre rôle---</option>
+              <option value="admin">Admin</option>
+              <option value="user">User</option>
+            </select>
+            <span class="sign_in_error_message"></span>
+          </div>
+          <div class="form_item">
+            <label for="email">E-mail<span class="required">*</span></label>
+            <input type="text" name="email" placeholder="E-mail" />
+            <span class="sign_in_error_message"></span>
+          </div>
+          <div class="form_item">
+            <label for="pwd">Password<span class="required">*</span></label>
+            <div class="pwd_card">
+              <input type="password" name="pwd" placeholder="Password" />
+              <div class="click_sign_in_password">
+                <img
+                  src="img/eye-closed.svg"
+                  alt="hide_password"
+                  id="click_sign_in_password_hide"
+                />
+                <img
+                  src="img/eye-open.svg"
+                  alt="hide_password"
+                  id="click_sign_in_password_open"
+                />
+              </div>
+            </div>
+            <span class="sign_in_error_message"></span>
+          </div>
+          <div class="form_item form_btn">
+            <button type="submit" class="sign_in_btn">Connexion</button>
+          </div>
+        </form>
+      </main>
+    </section>
+    
+<!--     <script src="https://unpkg.com/axios/dist/axios.min.js"></script> -->
+
+    <script src="JS/auth.js"></script>
+  </body>
+</html>
